@@ -37,7 +37,7 @@ const LIKE_CUTOUTS: CutoutItem[] = [
   {
     id: 'like-camera',
     label: 'Photography',
-    src: `${import.meta.env.BASE_URL}images/optimized/like-camera.webp',
+    src: `${import.meta.env.BASE_URL}images/optimized/like-camera.webp`,
     alt: 'Silver and black Fujifilm rangefinder camera cutout',
     title: 'Rangefinder Photography',
     description: 'Capturing candid moments, architectural lines, and moody lighting using analog and digital cameras.',
@@ -77,7 +77,7 @@ const LIKE_CUTOUTS: CutoutItem[] = [
   {
     id: 'like-airpods',
     label: 'Music',
-    src: `${import.meta.env.BASE_URL}images/optimized/like-airpods.webp',
+    src: `${import.meta.env.BASE_URL}images/optimized/like-airpods.webp`,
     alt: 'Open white AirPods Pro charging case cutout',
     title: 'Music is what fuels me.',
     description: 'Here are some of my favorite albums',
@@ -116,7 +116,7 @@ const LIKE_CUTOUTS: CutoutItem[] = [
   {
     id: 'like-biryani',
     label: 'Biryani',
-    src: `${import.meta.env.BASE_URL}images/optimized/like-biryani.webp',
+    src: `${import.meta.env.BASE_URL}images/optimized/like-biryani.webp`,
     alt: 'Top-down bowl of spiced chicken biryani with lime and garnish cutout',
     title: 'healing wealing kuch nhi hota, biryani khao aur so jao',
     description: 'The ultimate philosophy for life: skip the stress, enjoy good food, and get a solid night of rest.',
@@ -125,7 +125,7 @@ const LIKE_CUTOUTS: CutoutItem[] = [
   {
     id: 'like-graphic-design',
     label: 'Graphic Design',
-    src: `${import.meta.env.BASE_URL}images/graphic-design.webp',
+    src: `${import.meta.env.BASE_URL}images/graphic-design.webp`,
     alt: 'Red and blue typographic poster design by Ishit Singh',
     title: 'Typography & Poster Design',
     description: 'Exploring Swiss design principles, grid systems, and bold typographic poster compositions.',
@@ -159,7 +159,7 @@ const LIKE_CUTOUTS: CutoutItem[] = [
   {
     id: 'like-movies',
     label: 'Movies',
-    src: `${import.meta.env.BASE_URL}images/optimized/like-movies.webp',
+    src: `${import.meta.env.BASE_URL}images/optimized/like-movies.webp`,
     alt: 'Vintage Sony Trinitron CRT television cutout',
     title: 'Cinema & CRT Nostalgia',
     description: 'Studying cinematography, sci-fi storytelling, and vintage display aesthetics.',
