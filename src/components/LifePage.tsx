@@ -28,7 +28,7 @@ const LIKE_CUTOUTS: CutoutItem[] = [
   {
     id: 'like-jet',
     label: 'Jets',
-    src: `${import.meta.env.BASE_URL}images/$1`optimized/like-jet.webp',
+    src: `${import.meta.env.BASE_URL}images/optimized/like-jet.webp`,
     alt: 'Stealth fighter jet top-down silhouette cutout',
     title: 'Advanced Aviation & Jets',
     description: 'Fascinated by aerodynamic engineering, stealth design, and high-performance fighter aircraft.',
