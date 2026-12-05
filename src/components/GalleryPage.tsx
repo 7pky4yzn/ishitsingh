@@ -23,7 +23,7 @@ interface GalleryPhoto {
 const GALLERY_PHOTOS: GalleryPhoto[] = [
   {
     id: 'sunfest-study-prep',
-    src: "assets/aistudio/IMG-20220729-WA0008_77585c27.webp',
+    src: "assets/aistudio/IMG-20220729-WA0008_77585c27.webp",
     alt: 'Students studying and highlighting notes together on floor mats during the Sunfest 2022 trip',
     title: 'Sunfest Study Session',
     description: 'Students collaborating and highlighting notes together on floor mats during the Sunfest 2022 inter-school trip.',
@@ -31,7 +31,7 @@ const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'sunfest-bus-trip',
-    src: "assets/aistudio/IMG-20220729-WA0018_51ac386f.webp',
+    src: "assets/aistudio/IMG-20220729-WA0018_51ac386f.webp",
     alt: 'Co-curricular group bus ride with classmates and teachers on the way to Sunfest 2022',
     title: 'Sunfest Coach Ride',
     description: 'Co-curricular group bus journey with classmates and faculty on the way to Sunfest 2022.',
@@ -40,7 +40,7 @@ const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'sunfest-booth',
-    src: "assets/aistudio/IMG-20220730-WA0025_b2f9eb8d.webp',
+    src: "assets/aistudio/IMG-20220730-WA0025_b2f9eb8d.webp",
     alt: 'Classmates posing together at the Sunfest 2022 photo booth',
     title: 'Sunfest Photo Booth',
     description: 'Classmates posing together at the commemorative photo booth during Sunfest 2022.',
@@ -49,7 +49,7 @@ const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'sunfest-aquazone-group',
-    src: "assets/aistudio/IMG-20220730-WA0027_0d656623.webp',
+    src: "assets/aistudio/IMG-20220730-WA0027_0d656623.webp",
     alt: 'Large group photo of students and teachers on the steps at Sunfest 2022',
     title: 'Sunfest Delegation Group',
     description: 'Full delegation group photo of students and supervising teachers gathered on the steps at Sunfest 2022.',
@@ -58,7 +58,7 @@ const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'hindi-ail-collage',
-    src: "assets/aistudio/IMG-20240511-WA0003_b050178c.webp',
+    src: "assets/aistudio/IMG-20240511-WA0003_b050178c.webp",
     alt: 'Art Integrated Learning Hindi drama collage for Saccha Teerthyatri classroom performance',
     title: 'Hindi Art Integrated Drama',
     description: 'Art Integrated Learning Hindi drama project and character collage prepared for the Saccha Teerthyatri classroom performance.',
@@ -67,7 +67,7 @@ const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'sunbeam-podium-presentation',
-    src: "assets/aistudio/Insta_Saver__sunbeamschoolrobertsganj_carousel_Ddd1eHDEgOV_image_1440x1080_11_3e8c2713.jpg',
+    src: "assets/aistudio/Insta_Saver__sunbeamschoolrobertsganj_carousel_Ddd1eHDEgOV_image_1440x1080_11_3e8c2713.jpg",
     alt: 'Ishit Singh speaking at the Sunbeam School Robertsganj podium during a school event',
     title: 'Sunbeam Podium Presentation',
     description: 'Addressing the school assembly from the official Sunbeam School Robertsganj podium.',
@@ -76,7 +76,7 @@ const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'debate-opposition-bench',
-    src: "assets/aistudio/IMG-20251113-WA0009_49a6f7a6.webp',
+    src: "assets/aistudio/IMG-20251113-WA0009_49a6f7a6.webp",
     alt: 'Ishit Singh seated on the Opposition bench during the school debate and youth parliament session',
     title: 'Youth Parliament Opposition Bench',
     description: 'Seated on the Opposition bench during the school debate and youth parliament session, preparing arguments and rebuttals.',
@@ -85,7 +85,7 @@ const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'debate-leader-opposition',
-    src: "assets/aistudio/IMG-20251113-WA0010_e70deb65.webp',
+    src: "assets/aistudio/IMG-20251113-WA0010_e70deb65.webp",
     alt: 'Leader of Opposition addressing the assembly with Ishit Singh at the Opposition desk',
     title: 'Debate Assembly Session',
     description: 'Leader of Opposition addressing the assembly with Ishit Singh at the Opposition desk during the annual school debate tournament.',
@@ -94,7 +94,7 @@ const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'podium-assembly-speech',
-    src: "assets/aistudio/Screenshot_5-12-2026_15220_www.instagram.com_d6b323b3.jpeg',
+    src: "assets/aistudio/Screenshot_5-12-2026_15220_www.instagram.com_d6b323b3.jpeg",
     alt: 'Ishit Singh at the Sunbeam School podium delivering a speech during school assembly',
     title: 'Assembly Speech at Podium',
     description: 'Delivering a speech from the Sunbeam School podium during school assembly.',
