@@ -10,7 +10,7 @@ import {
   type LightboxItem,
 } from './CardLightbox';
 
-const FAVORITE_TEACHER_IMG = '/assets/aistudio/Untitled-1_b7a1bca1.webp';
+const FAVORITE_TEACHER_IMG = "assets/aistudio/Untitled-1_b7a1bca1.webp';
 
 interface AcademicDropdownSection {
   id: string;

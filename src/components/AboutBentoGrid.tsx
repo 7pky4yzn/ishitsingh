@@ -5,7 +5,7 @@ export function FullscreenImage() {
     <div className="relative w-full h-[85vh] sm:h-screen md:h-[75vh] overflow-hidden bg-[#2f00ff]">
       <picture className="block w-full h-full">
         <img
-          src="/assets/aistudio/Untitled-1_4a6e4ad0.jpg"
+          src="assets/aistudio/Untitled-1_4a6e4ad0.jpg"
           alt="Ishit Singh"
           width={1920}
           height={1536}
